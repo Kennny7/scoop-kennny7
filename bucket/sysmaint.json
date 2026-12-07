@@ -1,12 +1,12 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Cross-Platform System Maintenance, Security & Data Recovery Microservice by Kennny7 Microservices",
   "homepage": "https://github.com/Kennny7/sysmaint",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Kennny7/sysmaint/releases/download/v0.1.0/sysmaint-v0.1.0-windows-x64.zip",
-      "hash": "F23ABBC3ED416F679A36535FEE3877108476186A36CE8163223954339F79C940"
+      "url": "https://github.com/Kennny7/sysmaint/releases/download/v0.1.1/sysmaint-v0.1.1-windows-x64.zip",
+      "hash": "9986E69835C8916B8C25796BE23193A95DFE6AAE25303E70C9CB71E4894E27AB"
     }
   },
   "bin": "sysmaint.exe",

@@ -1,0 +1,33 @@
+{
+  "version": "0.1.0",
+  "description": "AI-powered Git commit automation CLI and microservice supporting Ollama and OpenAI /v1 endpoints.",
+  "homepage": "https://github.com/Kennny7/smart-committer",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/Kennny7/smart-committer/releases/download/v0.1.0/smart-committer-v0.1.0-windows-x64.zip",
+      "hash": "FCD28F686A95E41C23A0EB9A332D35819E1F5EA45FC778639522ADAB233F46F1"
+    }
+  },
+  "bin": [
+    [
+      "smart-committer.exe",
+      "smart-committer"
+    ],
+    [
+      "smart-committer.exe",
+      "smc"
+    ]
+  ],
+  "notes": [
+    "Run 'smc --help' or 'smart-committer --help' in any git repository, or 'smc serve' to launch the microservice."
+  ],
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/Kennny7/smart-committer/releases/download/v$version/smart-committer-v$version-windows-x64.zip"
+      }
+    }
+  }
+}
